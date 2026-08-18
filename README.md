@@ -6,7 +6,9 @@
 ## 👨🏻‍💻 About Me
 
 - 🔭   I’m a Software & Information Systems Engineering student at the [National School of Applied Sciences in Khouribga](http://ensak.usms.ac.ma/ensak/).
-- 🤔   📅 Jul. 2025 – Oct. 2025 — Front-End & Information Systems Intern at [EXPERTS HUMAN CAPITAL (EHC Group)](http://expertshumancapital.com), where I built the front-end of a recruitment information system using React, TypeScript, and Tailwind CSS, converting Figma designs into responsive interfaces while contributing to data modeling and agile workflows.
+- 🚀   📅 **Jun. 2026 – Sep. 2026** — Full-Stack Developer Intern at [Smart Holol](https://smartholol.com/), where I developed a multi-country **Pharmaceutical Management System** for Morocco, Canada, and Australia using Django REST Framework, React.js, TypeScript, Tailwind CSS, Docker, and PostgreSQL, while contributing to AI-powered features for medication expiration, stock monitoring, and sales insights.
+- 🏗️   Designed and documented the system architecture using UML, documented APIs with Swagger/OpenAPI, and collaborated on project and data management using NocoDB, Git/GitHub, and Agile workflows.
+- 🤔   📅 **Jul. 2025 – Oct. 2025** — Front-End & Information Systems Intern at [EXPERTS HUMAN CAPITAL (EHC Group)](http://expertshumancapital.com), where I built the front-end of a **recruitment information system** using React, TypeScript, and Tailwind CSS, converting Figma designs into responsive interfaces while contributing to data modeling and agile workflows.
 - 🎓   Studying Information Systems, Full Stack Development, Data Analysis, and BI.
 - 💼   Currently, I'm adding my projects in my GitHub.
 - 🤖   Enthusiast in Full Stack Development, I am passionate about digital solutions and optimizing information processes.
@@ -75,9 +77,13 @@
 - 🎰   Applied Statistics and mathematics
 
 ### 🔍 GitHub Stats
+
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=soufianezekaoui&show_icons=true&theme=dracula" height="150" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=soufianezekaoui&layout=compact&theme=dracula" height="150" />
+
+  <img src="https://github-readme-stats.vercel.app/api?username=soufianezekaoui&show_icons=true&count_private=true&include_all_commits=true&theme=dracula&hide_border=true&rank_icon=github" height="170" />
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soufianezekaoui&layout=compact&langs_count=8&theme=dracula&hide_border=true" height="170" />
+
 </div>
 
 ### 📊 GitHub Metrics Card
