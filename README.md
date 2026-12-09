@@ -1,5 +1,7 @@
 <div align="center">
 
+<img height="110" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="Coding animation" />
+
 # SOUFIANE ZEKAOUI
 
 ### Software & Information Systems Engineering
@@ -8,185 +10,82 @@
 
 *Full-Stack Development · Software Architecture · Data & AI*
 
-\<br/>
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-172033?style=flat-square&logo=github&logoColor=white)](https://github.com/soufianezekaoui)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soufiane-zekaoui-445b1b352/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-8B7355?style=flat-square&logo=googlechrome&logoColor=white)](https://soufianezekaoui.github.io/my_soufianeze_portfolio/)
 
-\<a href="[https://github.com/soufianezekaoui](https://github.com/soufianezekaoui)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-soufianezekaoui-172033?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-soufianezekaoui-172033?style=flat-square\&logo=github\&logoColor=white)" />
-\</a>
-\<a href="[https://www.linkedin.com/in/soufiane-zekaoui-445b1b352/](https://www.linkedin.com/in/soufiane-zekaoui-445b1b352/)">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" />
-\</a>
-\<a href="[https://soufianezekaoui.github.io/my_soufianeze_portfolio/](https://soufianezekaoui.github.io/my_soufianeze_portfolio/)">
-&#x20; \<img src="[https://img.shields.io/badge/Portfolio-Explore-8B7355?style=flat-square&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-8B7355?style=flat-square\&logo=googlechrome\&logoColor=white)" />
-\</a>
-
-\<br/>\<br/>
-
-\</div>
+</div>
 
 ---
 
-## `whoami` — Beyond the Code
+### `whoami` — A little about me
 
-I am **Soufiane Zekaoui**, a Software & Information Systems Engineering student at the National School of Applied Sciences of Khouribga (ENSA Khouribga).
+I'm a Software & Information Systems Engineering student at **ENSA Khouribga, Morocco**.
 
-My interests lie at the intersection of software engineering, information systems, and intelligent applications. I enjoy understanding how systems work, designing their architecture, and translating complex requirements into reliable, maintainable software.
+I enjoy understanding complex problems, designing well-structured systems, and turning ideas into reliable software. My interests span full-stack engineering, software architecture, data science, and intelligent applications.
 
-I approach development as an engineering discipline: understanding the problem comes first, followed by modeling, architectural decisions, implementation, testing, and continuous improvement.
+Currently exploring **Agentic AI, RAG systems, and distributed architectures**.
 
-**A few things that shape my journey:**
+### `what_i_build` — Areas of interest
 
-- **Software Engineering:** Building structured applications with attention to architecture, maintainability, security, and software quality.
-- **Full-Stack Development:** Connecting responsive user experiences with robust backend services, APIs, and databases.
-- **Data & Artificial Intelligence:** Exploring statistical analysis, machine learning, predictive modeling, and Retrieval-Augmented Generation (RAG).
-- **Information Systems:** Understanding business requirements, data organization, governance, and the relationship between technology and organizational processes.
-- **Continuous Learning:** Studying new concepts, experimenting with technologies, and strengthening fundamentals rather than following trends blindly.
+- **Software Engineering:** Full-stack applications, REST APIs, system design.
+- **Data & AI:** Data analysis, machine learning, predictive modeling, RAG.
+- **Information Systems:** Data modeling, business processes, and system architecture.
 
-## `experience` — Engineering in Practice
+### `selected_work` — Featured projects
 
-### Full-Stack Developer Intern | Smart Holol
+| Project | Focus | Technologies |
+|---|---|---|
+| [AERIS](https://github.com/soufianezekaoui/aeris-aviation-ai) | Aviation Intelligence & Agentic RAG | Python, FastAPI, PostgreSQL |
+| [Rachida's Naïve Art World](https://github.com/soufianezekaoui/rachida-naive-art-world) | Full-Stack Art Platform | Angular, Spring Boot, PostgreSQL |
+| [MEDIVISION-PRO](https://github.com/soufianezekaoui/MEDIVISION-PRO) | Medical Analytics & Prediction | Python, Flask, Pandas, Scikit-learn |
+| [Demographic Data Analyzer](https://github.com/soufianezekaoui/demographic-data-analyzer) | Data Exploration | Python, Pandas, Flask |
+| [Machine Learning Projects](https://github.com/soufianezekaoui/fCC-ml-projects-RPS-SMS-HealthCosts-BookReco) | Practical ML Projects | Python, TensorFlow, Scikit-learn |
+| [Data Analysis Projects](https://github.com/soufianezekaoui/fcc-data-analysis-projects) | Statistical Analysis & Visualization | Python, NumPy, Pandas |
 
-*June 2026 – September 2026*
+### `toolbox` — Technologies & tools
 
-Contributed to the development of a multi-country pharmaceutical management system serving operational contexts in Morocco, Canada, and Australia.
+**Languages**
 
-- Developed RESTful services using Django REST Framework.
-- Built frontend interfaces with React, TypeScript, and Tailwind CSS.
-- Worked with PostgreSQL and Docker.
-- Contributed to AI-powered features for medication expiration monitoring, stock management, and sales insights.
-- Participated in system architecture design, UML documentation, and API specification using Swagger/OpenAPI.
+![Languages](https://skillicons.dev/icons?i=python,java,javascript,typescript,html,css)
 
-**Technologies:** Python · Django REST Framework · React · TypeScript · PostgreSQL · Docker
+**Frontend & Backend**
 
-### Front-End & Information Systems Intern | EHC Group
+![Frameworks](https://skillicons.dev/icons?i=react,angular,tailwind,spring,django,flask,fastapi)
 
-*July 2025 – October 2025*
+**Data, Infrastructure & Tools**
 
-Contributed to the frontend development of a recruitment information system.
+![Tools](https://skillicons.dev/icons?i=numpy,pandas,tensorflow,postgres,mysql,docker,aws,git,github,linux,figma)
 
-- Translated Figma designs into responsive interfaces.
-- Developed frontend components using React, TypeScript, and Tailwind CSS.
-- Participated in conceptual data modeling and information system design.
-- Collaborated through Git/GitHub and Agile project management practices.
+### `experience` — Professional experience
 
-**Technologies:** React · TypeScript · Tailwind CSS · Figma · Git · Jira
+- **Full-Stack Developer Intern — Smart Holol** · 2026
+- **Front-End & Information Systems Intern — EHC Group** · 2025
 
-## `selected_work` — Things I've Built
+### `github_activity` — My GitHub footprint
 
-I believe engineering is best demonstrated through working systems and the decisions behind them.
+<div align="center">
 
-### Software Engineering & Full-Stack
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=soufianezekaoui&show_icons=true&include_all_commits=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
 
-| Project                                                                                 | Description                                                                                                  | Technologies                                      |
-| --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------- |
-| [SyndicoApp](https://github.com/soufianezekaoui)                                        | Condominium management platform with administrative workflows, resident management, and integrated services. | Java · Spring Boot · Spring Security · MySQL      |
-| [Rachida's Naïve Art World](https://github.com/soufianezekaoui/rachida-naive-art-world) | Collaborative full-stack platform for presenting and managing the work of a self-taught visual artist.       | Angular · Spring Boot · PostgreSQL · Tailwind CSS |
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soufianezekaoui&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
 
-### Data Science & Machine Learning
+<img src="https://streak-stats.demolab.com?user=soufianezekaoui&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 
-| Project                                                                                                      | Description                                                                                                                          | Technologies                               |
-| ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------ |
-| [MEDIVISION-PRO](https://github.com/soufianezekaoui/MEDIVISION-PRO)                                          | Medical analytics dashboard exploring patient data and cardiovascular risk prediction.                                               | Python · Flask · Pandas · Scikit-learn     |
-| [Demographic Data Analyzer](https://github.com/soufianezekaoui/demographic-data-analyzer)                    | Interactive exploration of demographic patterns and relationships in the 1994 US Census dataset.                                     | Python · Pandas · Flask · Chart.js         |
-| [Machine Learning Projects](https://github.com/soufianezekaoui/fCC-ml-projects-RPS-SMS-HealthCosts-BookReco) | A collection of five practical machine-learning projects covering classification, regression, recommendation, and image recognition. | Python · TensorFlow · Keras · Scikit-learn |
-| [Data Analysis Projects](https://github.com/soufianezekaoui/fcc-data-analysis-projects)                      | Statistical computing, time-series visualization, and predictive analysis using Python.                                              | NumPy · Pandas · Matplotlib · SciPy        |
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=soufianezekaoui&theme=github-compact&hide_border=true" alt="Contribution activity graph" />
 
-### Research & Ongoing Exploration
+</div>
 
-**AERIS — Aviation Intelligence & RAG**
+### `beyond_code`
 
-An engineering project exploring an agentic Retrieval-Augmented Generation system for aviation investigation knowledge. The objective is to connect aviation reports and technical documentation with contextual retrieval, structured reasoning, and reliable information access.
+Outside engineering, I enjoy **reading, science, technology, and thoughtful design** — preferably with a good cup of Moroccan tea. ☕
 
-**Focus:** Python · FastAPI · RAG · LLMs · Vector Search · PostgreSQL · AWS
+---
 
-[Explore AERIS](https://github.com/soufianezekaoui/aeris-aviation-ai)
+<div align="center">
 
-## `toolbox` — Technologies & Tools
+*Build thoughtfully. Understand deeply. Keep exploring.*
 
-I work with different technologies depending on the engineering problem, architectural requirements, and project objectives.
+**Soufiane Zekaoui**
 
-### Languages
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,javascript,typescript,html,css,sql](https://skillicons.dev/icons?i=python,java,javascript,typescript,html,css,sql)" />
-\</p>
-
-### Frontend Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,angular,tailwind,bootstrap,vite](https://skillicons.dev/icons?i=react,angular,tailwind,bootstrap,vite)" />
-\</p>
-
-### Backend & Frameworks
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=spring,django,flask,fastapi](https://skillicons.dev/icons?i=spring,django,flask,fastapi)" />
-\</p>
-
-### Data, Machine Learning & AI
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=numpy,pandas,tensorflow,sklearn,matplotlib](https://skillicons.dev/icons?i=numpy,pandas,tensorflow,sklearn,matplotlib)" />
-\</p>
-
-### Databases, Infrastructure & Tools
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,aws,git,github,linux,vscode,idea,figma](https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,aws,git,github,linux,vscode,idea,figma)" />
-\</p>
-
-## `credentials` — Learning & Certifications
-
-| Certification                                    | Issuing Organization |
-| ------------------------------------------------ | -------------------- |
-| Machine Learning with Python                     | freeCodeCamp         |
-| Data Analysis with Python                        | freeCodeCamp         |
-| Responsive Web Design                            | freeCodeCamp         |
-| Getting Started with Git and GitHub              | IBM · Coursera       |
-| Legacy JavaScript Algorithms and Data Structures | freeCodeCamp         |
-
-[View my freeCodeCamp certifications](https://www.freecodecamp.org/)
-
-## `engineering_principles` — How I Approach Development
-
-I value the engineering process as much as the final implementation.
-
-- **Understand before implementing:** Define the problem, identify constraints, and clarify requirements.
-- **Design before coding:** Model the system, establish its boundaries, and make architectural decisions deliberately.
-- **Build with purpose:** Choose technologies based on their suitability, not simply their popularity.
-- **Document what matters:** Make technical decisions, system behavior, and architecture understandable to others.
-- **Validate the result:** Test assumptions, evaluate implementations, and improve iteratively.
-
-I am particularly interested in complex software systems, distributed architectures, and the practical application of AI in real-world environments.
-
-## `beyond_engineering` — A Little More About Me
-
-Not everything interesting happens in an IDE.
-
-I enjoy reading, exploring ideas, learning about science and technology, and discovering how different disciplines connect.
-
-I appreciate thoughtful design, well-written documentation, and the elegance of a solution that makes a complicated problem understandable.
-
-And, of course, a good cup of Moroccan tea is always welcome.
-
-> "The important thing is not to stop questioning. Curiosity has its own reason for existing." — Albert Einstein
-
-## `connect` — Let's Exchange Ideas
-
-I am always interested in meaningful technical discussions, collaborative projects, and opportunities to learn from people who enjoy building things that matter.
-
-Whether it is software engineering, information systems, data science, or emerging AI technologies, I would be happy to connect.
-
-\<div align="center">
-
-\<a href="mailto\:soufiane.zekaoui\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-Let](https://img.shields.io/badge/Email-Let)'s_Talk-BB4430?style=for-the-badge&logo=gmail&logoColor=white" /> \</a> \<a href="[https://www.linkedin.com/in/soufiane-zekaoui-445b1b352/](https://www.linkedin.com/in/soufiane-zekaoui-445b1b352/)">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="[https://soufianezekaoui.github.io/my_soufianeze_portfolio/](https://soufianezekaoui.github.io/my_soufianeze_portfolio/)">   \<img src="[https://img.shields.io/badge/Portfolio-Explore-172033?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-172033?style=for-the-badge\&logo=googlechrome\&logoColor=white)" /> \</a>
-
-\<br/>\<br/>
-
-**Build thoughtfully. Understand deeply. Keep exploring.**
-
-\<br/>
-
-*Soufiane ZEKAOUI*
-
-\</div>
+</div>
