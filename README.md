@@ -46,15 +46,11 @@ const soufiane = {
 
 An educational assistant that answers questions about **accident investigation reports** with RAG. Every answer is tied to the exact passages it came from, and the system says so when the evidence isn't there.
 
-```mermaid
-flowchart LR
-    A[PDF reports] --> B[Cleaning & chunking]
-    B --> C[(Vector index)]
-    Q[Question] --> D[Passage retrieval]
-    C --> D
-    D --> E[LLM answer]
-    E --> F[Cited answer or honest refusal]
-```
+<div align="center">
+
+<img src="assets/aeris-architecture.png" alt="AERIS architecture diagram" width="860" />
+
+</div>
 
 **Python · FastAPI · LangChain · PostgreSQL** — with a built-in evaluation sweep that scores retrieval and refusal. [Explore the repo →](https://github.com/soufianezekaoui/aeris-aviation-ai)
 
@@ -96,7 +92,10 @@ flowchart LR
 
 <div align="center">
 
-<img src="assets/github-metrics.svg" alt="GitHub metrics" width="780" />
+<img src="assets/metrics-calendar.svg" alt="3D contribution calendar" width="780" />
+
+<img src="assets/metrics-languages.svg" alt="Most used languages" width="380" />
+<img src="assets/metrics-overview.svg" alt="Overview and habits" width="380" />
 
 </div>
 
