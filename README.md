@@ -78,11 +78,35 @@ An educational assistant that answers questions about **accident investigation r
 
 ## 🛠 Tech Stack
 
+## 🛠 Tech Stack
+
 <div align="center">
 
-![Languages](https://skillicons.dev/icons?i=python,java,javascript,typescript,html,css)
-![Frameworks](https://skillicons.dev/icons?i=react,angular,tailwind,spring,django,flask,fastapi)
-![Tools](https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,git,github,linux,figma,tensorflow,pandas)
+**Languages**
+
+![Languages](https://skillicons.dev/icons?i=python,java,javascript,typescript,c,html,css)
+
+**Frameworks & Libraries**
+
+![Frameworks](https://skillicons.dev/icons?i=react,angular,tailwind,spring,django,flask,fastapi,bootstrap,jquery,sklearn,tensorflow,pandas,numpy)
+
+**Databases**
+
+![Databases](https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite)
+
+**Tools & Platforms**
+
+![Tools](https://skillicons.dev/icons?i=docker,git,github,linux,figma,jira)
+
+**Design & Modeling**
+
+![Design](https://img.shields.io/badge/UML-Design%20%26%20Modeling-5B6DCD?style=for-the-badge)
+![Lucidchart](https://img.shields.io/badge/Lucidchart-FF8000?style=for-the-badge)
+![StarUML](https://img.shields.io/badge/StarUML-2D3748?style=for-the-badge)
+
+**Additional Technologies**
+
+![AJAX](https://img.shields.io/badge/AJAX-005571?style=for-the-badge)
 
 </div>
 
