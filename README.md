@@ -69,14 +69,13 @@ An educational assistant that answers questions about **accident investigation r
 
 | Project | Focus | Stack |
 |---|---|---|
-| [**Rachida's Naïve Art World**](https://github.com/soufianezekaoui/rachida-naive-art-world) | Full-stack art platform | Angular · Spring Boot · PostgreSQL |
+| [**Rachida's Naïve Art World**](https://github.com/soufianezekaoui/rachida-naive-art-world) | Full-stack art portfolio & e-commerce platform | Angular · Spring Boot · PostgreSQL |
+| [**SyndicoApp**](https://github.com/msabr/Syndico-app) | Full-stack condominium management system with integrated chatbot & multilingual support | Spring Boot 3 · Spring Security · Thymeleaf · MySQL · Bootstrap 5 |
 | [**MEDIVISION-PRO**](https://github.com/soufianezekaoui/MEDIVISION-PRO) | Medical analytics & prediction | Python · Flask · Scikit-learn |
 | [**ML Projects**](https://github.com/soufianezekaoui/fCC-ml-projects-RPS-SMS-HealthCosts-BookReco) | Applied machine learning | Python · TensorFlow |
-| [**Data Analysis**](https://github.com/soufianezekaoui/fcc-data-analysis-projects) | Statistics & visualization | NumPy · Pandas |
+| [**Data Analysis**](https://github.com/soufianezekaoui/fcc-data-analysis-projects) | Statistics & data visualization | NumPy · Pandas |
 
 ---
-
-## 🛠 Tech Stack
 
 ## 🛠 Tech Stack
 
